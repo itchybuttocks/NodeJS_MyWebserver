@@ -108,19 +108,24 @@ the values for port, username and password are defined in file ./MyWebserver/js/
 
 ## Screenshots
 
-login page:
+### login page:
+
 <img src="screenshots/page-login.png">
 
-main page:
+### main page:
+
 <img src="screenshots/page-main.png">
 
-language selection:
+### language selection:
+
 <img src="screenshots/page-language.png">
 
-theme color selection:
+### theme color selection:
+
 <img src="screenshots/page-theme.png">
 
-example page2:
+### example page2:
+
 <img src="screenshots/page-example.png">
 
 
@@ -191,13 +196,13 @@ G_PORT: 9090,
 
 
 ### generating your own private TLS certificate for 'MyWebserver'
-if required, generate your own TLS certificate and 
-replace the following certificate files within 'MyWebserver':
-'/opt/node-www/MyWebserver/tls/cert.pem' and 
-'/opt/node-www/MyWebserver/tls/cert.pem'.
+if required, generate your own TLS certificate and replace the following certificate files within 'MyWebserver':
+* '/opt/node-www/MyWebserver/tls/cert.pem' 
+* '/opt/node-www/MyWebserver/tls/cert.pem'
 
 
-### ensuring secure login procedures for 'MyWebserver'
+
+### ensuring a secure login to 'MyWebserver'
 to ensure a secure login procedure, deactivate 'auto-login' in the web-browser.
 for example, to disable 'auto-login' in Firefox set 'signon.autofillForms==false' in 'about:config'.
 
