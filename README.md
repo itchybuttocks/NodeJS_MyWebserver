@@ -3,7 +3,7 @@
 
 ## Description
 
-'MyWebserver' is a useful and complete webserver framework for Linux distributions like RasberryPi-OS and Debian.
+'MyWebserver' is a complete webserver framework for Linux distributions like RasberryPi-OS and Debian.
 it is based on the NodeJS module "express", which is an efficient and stable multiple-access web-server using low cpu load and low memory.
 the project 'MyWebserver' can be considered as an application framework for a wide range of useful server applications in private or business network environments.
 
