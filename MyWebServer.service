@@ -1,0 +1,17 @@
+[Unit]
+Description = MyWebServer
+After = network.target
+ 
+[Service]
+Type = simple
+ExecStart = /opt/node-www/MyWebServer/Main.js
+WorkingDirectory = /opt/node-www/MyWebServer
+User = root
+Group = root
+Restart = always
+SyslogIdentifier = MyWebServer.log
+RestartSec = 30
+TimeoutStartSec = infinity
+ 
+[Install]
+WantedBy = multi-user.target

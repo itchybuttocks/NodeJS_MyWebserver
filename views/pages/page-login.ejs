@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+    <%- include('../partials/head'); %>
+</head>
+
+<body>
+
+<header>
+  
+  <script>
+    function onClick(index)
+    {
+      setCookie("MyWebserver_language", index, 30);
+      window.location="page-languages";  // restarting the current webpage through the webserver...
+    }
+  </script>
+  
+</header>
+
+<main>
+    <div class="w3-container w3-theme">
+      <h2>MyWebserver</h2>
+
+      <div class="w3-container w3-theme">
+        <h2><%= lang.current_language %></h2>
+          <button onclick="onClick('en')"><img src="images/en.png" width="50" height="30"/></button>
+          <button onclick="onClick('de')"><img src="images/de.png" width="50" height="30"/></button>
+          <button onclick="onClick('es')"><img src="images/es.png" width="50" height="30"/></button>
+          <button onclick="onClick('fr')"><img src="images/fr.png" width="50" height="30"/></button>
+          <button onclick="onClick('ua')"><img src="images/ua.png" width="50" height="30"/></button>
+          <button onclick="onClick('it')"><img src="images/it.png" width="50" height="30"/></button>
+          <button onclick="onClick('pt')"><img src="images/pt.png" width="50" height="30"/></button>
+          <button onclick="onClick('id')"><img src="images/id.png" width="50" height="30"/></button>
+          <br>
+          <br>
+      </div>
+
+      <p><%= lang.not_authenticated %></p>
+        
+      <form class="w3-container" action="/login" method="post">
+        <p>
+        <label><%= lang.username %></label>
+        <input class="w3-input" type="text" id="username" name="username" placeholder="<%= lang.enter_username %>" >
+        </p>
+        <p>
+        <label><%= lang.password %></label>
+        <input class="w3-input" type="password" id="password" name="password" placeholder="<%= lang.enter_password %>" >
+        </p>
+        <br>
+        <button class="w3-theme-l1" onclick="window.location.reload()"><%= lang.cancel %></button>
+        <input class="w3-theme-l1" type="submit" value="<%= lang.login %>" />
+      </form>
+      </div>
+    
+</main>
+
+<footer>
+  <%- include('../partials/footer'); %>
+</footer>
+
+</body>
+</html>

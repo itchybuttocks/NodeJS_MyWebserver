@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('../partials/head'); %>
+    
+    <script>
+      function onClick(index)
+      {
+        setCookie("MyWebserver_theme", index, 30);
+        window.location="page-themes";  // restarting the current webpage through the webserver...
+      }
+    </script>
+    
+</head>
+
+
+<body>
+  
+<header>
+    <%- include("../partials/header"); %>
+</header>
+
+<main>
+  
+  <div class="w3-container w3-theme">
+    <h2><%= lang.theme %>...</h2>
+      <button onclick="onClick('1')"><%= lang.theme %>1</button>
+      <button onclick="onClick('2')"><%= lang.theme %>2</button>
+      <button onclick="onClick('3')"><%= lang.theme %>3</button>
+      <button onclick="onClick('4')"><%= lang.theme %>4</button>
+      <button onclick="onClick('5')"><%= lang.theme %>5</button>
+      <button onclick="onClick('6')"><%= lang.theme %>6</button>
+      <button onclick="onClick('7')"><%= lang.theme %>7</button>
+      <br>
+      <br>
+  </div>
+</main>
+
+<footer>
+    <%- include("../partials/footer"); %>
+</footer>
+
+</body>
+</html>
