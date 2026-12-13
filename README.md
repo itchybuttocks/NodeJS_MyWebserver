@@ -185,7 +185,7 @@ to add, remove or change user accounts in 'MyWebserver', edit file "users.json"
 
 
 ### changing the port number of 'MyWebserver'
-to change the port number used by 'MyWebserver' edit file "MyGLobals.json"
+to change the port number used by 'MyWebserver' edit file "MyGlobals.json"
 ```
 > cd /opt/node-www/MyWebserver/js
 > vi MyGlobals.json
